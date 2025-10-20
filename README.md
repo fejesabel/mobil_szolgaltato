@@ -1,4 +1,4 @@
-# **Programozás alapjai 3. nagy házi feladat**
+# **Programozás alapjai 2. nagy házi feladat**
 
 A feladat pontos leírása az  
 📄 **NHF specifikáció és terv.pdf**  
