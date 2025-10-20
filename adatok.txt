@@ -1,0 +1,5 @@
+cs	Alap	15	25
+Vicc Elek	Kiskorosi ut 34.	06203334455	Alap	133	146.6
+------
+!
+
